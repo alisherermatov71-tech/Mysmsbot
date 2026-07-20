@@ -6,9 +6,9 @@ from aiogram.dispatcher.filters.state import State, StatesGroup
 import requests
 
 # --- БАПТАУЛАР ---
-API_KEY = "0074455f628575a0f0a1650e42e12d1a"
+API_KEY = 6ec4d3a78896c2ee24d7cc944d2da87d
 API_URL = "https://topsmm.uz/api/v2"
-BOT_TOKEN = "8760840819:AAGjJVBOM2JBK0RS7q9pQRFrea1myWTb0wU"
+BOT_TOKEN = 6782714257:AAG3JXU_OqFCe2UytquYtaennYU9i8sXTkU
 ADMIN_ID = 123456789  # ӨЗ ID-ІҢДІ ЖАЗ
 
 bot = Bot(token=BOT_TOKEN)
